@@ -17,7 +17,7 @@
 -   It should be properly formatted and indented
 -   Please use proper naming for variables, do not use i,j,k,x,y,z. The variable name should be self explanatory.
 -   Use proper names for your files.
--   **Do all your changes in your forked repository branch and not in master branch untill asked.**
+-   **Do all your changes in your forked repository branch and not in master branch until asked.**
 -   **I will reject any pull request which looks like spammy or just to have +1 in the counter, so contribute quality code here!**
 -   As per guidlines of Hacktoberfest, I will not merge any **plagrised** code or any type of **fishy** code.
 
